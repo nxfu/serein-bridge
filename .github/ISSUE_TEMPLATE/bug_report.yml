@@ -1,0 +1,109 @@
+name: Bug Report
+description: Report a crash, connection issue, or unexpected behavior in Serein Bridge.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Serein Bridge**!
+        Please make sure you are on the [latest release](https://github.com/nxfu/serein-bridge/releases/latest) before submitting.
+
+  - type: input
+    id: version
+    attributes:
+      label: Serein Bridge Version
+      description: Found in Settings or the release filename.
+      placeholder: e.g. 0.1.0-beta.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / Package Format
+      options:
+        - Android (arm64-v8a APK)
+        - Android (armeabi-v7a APK)
+        - Android (x86_64 APK)
+        - Linux (AppImage)
+        - Linux (.deb)
+        - Linux (.rpm)
+        - Linux (Arch .pkg.tar.zst)
+        - Windows (installer .exe)
+        - Windows (portable .zip)
+        - macOS (Universal .dmg)
+        - iOS (.ipa)
+    validations:
+      required: true
+
+  - type: input
+    id: os_version
+    attributes:
+      label: OS Version
+      placeholder: e.g. Android 15, Ubuntu 24.04, Windows 11 24H2, macOS 15
+    validations:
+      required: true
+
+  - type: dropdown
+    id: client
+    attributes:
+      label: Connected Client
+      options:
+        - BitChord
+        - Mochy Music
+        - LastWave
+        - None / Not applicable
+    validations:
+      required: true
+
+  - type: dropdown
+    id: service
+    attributes:
+      label: Streaming Service (if relevant)
+      options:
+        - Not service-specific
+        - Tidal
+        - Deezer
+        - Qobuz
+        - Amazon Music
+        - Apple Music
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clearly describe the issue and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Serein Bridge
+        2. Go to ...
+        3. Tap / click ...
+        4. Observe error
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized Logs or Screenshots (optional)
+      description: Remove any tokens, ARLs, passwords, IP addresses, or personal data before pasting.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Safety Check
+      options:
+        - label: I have removed all tokens, ARLs, passwords, and personal info from this report.
+          required: true
