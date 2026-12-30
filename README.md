@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Serein Bridge" width="128" />
+  <img src="assets/readme-logo.jpg" alt="Serein Bridge" width="128" />
 
   <h1>Serein Bridge</h1>
 
