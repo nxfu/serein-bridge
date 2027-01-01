@@ -19,6 +19,14 @@
     &nbsp;&middot;&nbsp;
     <a href="SECURITY.md">Security</a>
   </p>
+
+  <p>
+    <a href="https://github.com/nxfu/serein-bridge/stargazers"><img src="https://serein.gaury.dev/badges/stars.svg" alt="Serein Bridge GitHub stars" /></a>
+    <a href="https://github.com/nxfu/serein-bridge/releases"><img src="https://serein.gaury.dev/badges/downloads.svg" alt="Serein Bridge app downloads" /></a>
+    <a href="https://discord.gg/FqjV6GjFse"><img src="https://serein.gaury.dev/badges/discord.svg" alt="Serein Discord members" /></a>
+    <a href="https://serein.gaury.dev/#activity"><img src="https://serein.gaury.dev/badges/users.svg" alt="Hosted Serein linked users" /></a>
+    <a href="https://serein.gaury.dev/#activity"><img src="https://serein.gaury.dev/badges/streams.svg" alt="Hosted Serein successful stream requests" /></a>
+  </p>
 </div>
 
 ---
